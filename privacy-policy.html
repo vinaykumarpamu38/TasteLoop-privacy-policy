@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Tasteloop</title>
+  <meta name="description" content="How the Tasteloop app collects, uses, shares and deletes your information.">
+  <style>
+:root {
+  --ink: #1f2328;
+  --muted: #5b6470;
+  --line: #e4e1da;
+  --bg: #fbfaf7;
+  --card: #ffffff;
+  --brand: #c2410c;
+  --brand-soft: #fff1e8;
+  --leaf: #2f7d4a;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+a { color: var(--brand); }
+a:hover { text-decoration-thickness: 2px; }
+
+header.site {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; }
+.logo { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.logo span { color: var(--brand); }
+nav a { margin-left: 18px; color: var(--muted); text-decoration: none; font-size: .95rem; }
+nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
+
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+main { padding: 40px 0 64px; }
+
+.hero { padding: 56px 0 40px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
+.hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 640px; margin: 0 0 26px; }
+.button {
+  display: inline-block; padding: 12px 22px; border-radius: 10px;
+  background: var(--brand); color: #fff; text-decoration: none; font-weight: 600;
+}
+.button.secondary { background: var(--brand-soft); color: var(--brand); margin-left: 8px; }
+
+h2 { font-size: 1.45rem; margin: 44px 0 12px; letter-spacing: -0.01em; }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 18px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+}
+.card h3 { margin-top: 0; }
+.card p { margin-bottom: 0; color: var(--muted); }
+.emoji { font-size: 1.6rem; display: block; margin-bottom: 6px; }
+
+table { width: 100%; border-collapse: collapse; margin: 14px 0; background: var(--card); font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+th { background: #f4f1ea; }
+
+.note {
+  background: var(--brand-soft); border-left: 4px solid var(--brand);
+  padding: 14px 16px; border-radius: 8px; margin: 18px 0;
+}
+ol.steps li { margin-bottom: 6px; }
+
+footer.site { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: .9rem; }
+footer.site a { color: var(--muted); margin-right: 16px; }
+
+@media (max-width: 560px) {
+  nav a { margin-left: 12px; }
+  .button.secondary { margin: 10px 0 0; }
+  th, td { padding: 8px; }
+}
+  </style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Effective date: 20 December 2026 · App: Tasteloop (Android, package <code>com.techy_pvk.loyalty</code>)</p>
+
+    <p>This policy explains what information the Tasteloop app ("Tasteloop", "we", "us") collects, why we collect it, who can see it, and how you can delete it. By using the app you agree to this policy. If you do not agree, please do not use the app.</p>
+
+    <h2>1. Who we are</h2>
+    <p>Tasteloop is a loyalty app that connects customers with participating restaurants. Customers collect points and visit stamps, receive rewards and can play short games to win prizes. Restaurant managers and waiters use the same app to run their restaurant's loyalty programme.</p>
+    <p>Contact for privacy questions: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+    <h2>2. Information we collect</h2>
+    <table>
+      <tr><th>Information</th><th>Why we need it</th><th>Required?</th></tr>
+      <tr><td><strong>Name and email address</strong></td><td>To create your account, sign you in, show your name to the restaurant staff who serve you, and send password reset emails.</td><td>Yes</td></tr>
+      <tr><td><strong>Password</strong></td><td>To sign you in. It is handled by Firebase Authentication and is never stored by us in readable form.</td><td>Yes</td></tr>
+      <tr><td><strong>Phone number</strong></td><td>Shown in your profile if you choose to add it.</td><td>No</td></tr>
+      <tr><td><strong>Profile photo</strong></td><td>Shown in your profile if you choose to upload one.</td><td>No</td></tr>
+      <tr><td><strong>Visits and bill amounts</strong></td><td>When a waiter scans your QR code, the restaurant records the visit date, the bill amount you paid and the points you earned. This is how your points, stamps and tier are calculated.</td><td>Yes, to use loyalty features</td></tr>
+      <tr><td><strong>Points, stamps and rewards</strong></td><td>To show your balance at each restaurant and track rewards you have earned and used.</td><td>Yes, to use loyalty features</td></tr>
+      <tr><td><strong>Game tries and prizes</strong></td><td>When you play a restaurant's game we record the game, the time, your score, whether you won, and whether the prize has been handed over. This enforces the "one try per day / week / month" rule and lets the restaurant give you your prize.</td><td>Only if you play</td></tr>
+      <tr><td><strong>Temporary QR code</strong></td><td>Your QR code contains a random code that is valid for about 2 minutes and can be used only once. It is deleted after it is scanned.</td><td>Yes, to record visits</td></tr>
+      <tr><td><strong>Crash reports</strong></td><td>If the app crashes, Firebase Crashlytics sends a technical report (device model, Android version, app version, the error and an installation identifier). We use it only to find and fix bugs.</td><td>Automatic</td></tr>
+    </table>
+    <p>For restaurant staff accounts we also store the role (manager or waiter) and the restaurant the account belongs to. For restaurants we store the information managers enter, such as the restaurant name, address, phone, opening hours, menu, prices and photos.</p>
+
+    <h3>What we do <em>not</em> collect</h3>
+    <ul>
+      <li>We do not collect your location.</li>
+      <li>We do not access your contacts, files, microphone or call logs.</li>
+      <li>We do not take payments or store any card or bank details. Bills are paid at the restaurant as usual.</li>
+      <li>We do not show advertising and do not use advertising identifiers.</li>
+    </ul>
+
+    <h2>3. Device permissions</h2>
+    <ul>
+      <li><strong>Camera</strong>: used only by restaurant staff to scan customers' QR codes. The camera image is processed on the phone to read the QR code; no photo or video is saved or uploaded. Customers are never asked for camera access. Profile and restaurant photos are chosen with the phone's own photo picker, which shares only the photo you pick.</li>
+      <li><strong>Internet</strong>: needed to sync your account and loyalty data.</li>
+      <li><strong>Vibration</strong>: short feedback when a QR code is scanned.</li>
+    </ul>
+
+    <h2>4. How we use your information</h2>
+    <ul>
+      <li>To provide the app: accounts, loyalty points, stamps, rewards, games and prizes.</li>
+      <li>To let restaurant staff record your visits and hand over your rewards and prizes.</li>
+      <li>To show restaurant managers simple reports about their own restaurant (for example number of visits, total bills, top customers and game winners).</li>
+      <li>To keep the service secure and prevent cheating or misuse (for example, limiting game tries and making QR codes single-use).</li>
+      <li>To fix crashes and improve the app.</li>
+    </ul>
+    <p>We do not sell your personal information and do not use it for advertising.</p>
+
+    <h2>5. Who can see your information</h2>
+    <ul>
+      <li><strong>Restaurants you visit</strong>: the manager and waiters of a restaurant can see your name, your email, and your visits, points, rewards, game results and prizes <em>at their restaurant only</em>. They cannot see your activity at other restaurants.</li>
+      <li><strong>App administrator</strong>: a small number of administrators can see accounts to manage restaurants, support users and stop misuse.</li>
+      <li><strong>Service providers</strong>: we use Google Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions and Crashlytics) to run the app, and Google ML Kit to read QR codes on the device. Google processes data on our behalf under its own terms: see the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      <li><strong>Legal reasons</strong>: we may disclose information if required by law or to protect the rights and safety of users, restaurants or the public.</li>
+    </ul>
+
+    <h2>6. Where and how your data is stored</h2>
+    <p>Data is stored on Google Firebase servers. The main database is located in the Mumbai region (asia-south1), India; some services may process data in other countries. All data is sent over encrypted connections (HTTPS/TLS) and is encrypted at rest by Google. Security rules on the server limit who can read and change each record.</p>
+
+    <h2>7. How long we keep it</h2>
+    <ul>
+      <li>Your account, points, rewards and game history are kept while your account exists.</li>
+      <li>QR codes are deleted when scanned and expire after about 2 minutes.</li>
+      <li>Crash reports are kept by Firebase Crashlytics for up to 90 days.</li>
+      <li>When you delete your account, your data is deleted as described below.</li>
+    </ul>
+
+    <h2 id="delete">8. Deleting your account and data</h2>
+    <p>You can delete your account at any time inside the app: <strong>menu → Settings → Delete account</strong>, then confirm with your password. This immediately and permanently deletes:</p>
+    <ul>
+      <li>your login, profile (name, email, phone) and profile photo;</li>
+      <li>your points, stamps and rewards at every restaurant;</li>
+      <li>your game tries and prizes, including unclaimed prizes;</li>
+      <li>your QR code.</li>
+    </ul>
+    <p>Restaurants keep their own record of past visits and bill amounts for their accounts. After deletion these records no longer contain your name or email; they are linked only to a random account identifier that can no longer be connected to you.</p>
+    <p>If you cannot open the app, email <a href="mailto:CONTACT_EMAIL?subject=Delete%20my%20Tasteloop%20account">CONTACT_EMAIL</a> from the email address you signed up with, with the subject <strong>"Delete my Tasteloop account"</strong>. We will delete your account and the data listed above within 30 days and reply to confirm. Deleting your account can't be undone: unused points, rewards and prizes are lost.</p>
+
+    <h2>9. Your choices and rights</h2>
+    <ul>
+      <li>View and edit your name, phone number and photo in <strong>Settings</strong>.</li>
+      <li>Change your password or reset it from the sign-in screen.</li>
+      <li>Delete your account and data at any time.</li>
+      <li>Ask us for a copy of your data, or to correct it, by emailing <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>. Depending on where you live (for example under India's Digital Personal Data Protection Act, 2023 or the EU/UK GDPR), you may have further rights, including to withdraw consent or complain to a data protection authority.</li>
+    </ul>
+
+    <h2>10. Games and prizes</h2>
+    <p>Games in Tasteloop are short games of skill. They are free to play: there are no purchases, no bets and no money involved. Prizes (for example a free dessert) are chosen and provided by each restaurant, not by Tasteloop, and must be collected at that restaurant. A restaurant may limit how often you can play and how many visits you need first.</p>
+
+    <h2>11. Children</h2>
+    <p>Tasteloop is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has given us personal information, contact us and we will delete it.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>We may update this policy when the app changes. We will change the effective date above and, for important changes, tell you in the app or in the Play Store release notes.</p>
+
+    <h2>13. Contact us</h2>
+    <p>Questions or requests about your privacy: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap"><p>© 2026 Tasteloop</p></div>
+</footer>
+</body>
+</html>
